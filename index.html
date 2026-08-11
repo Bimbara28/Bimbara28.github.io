@@ -16,6 +16,7 @@
 
   <title>Bimbara Rathnayake</title>
 
+
   <!-- Google Fonts -->
   <link
     rel="preconnect"
@@ -33,11 +34,13 @@
     rel="stylesheet"
   >
 
+
   <!-- Font Awesome -->
   <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
   >
+
 
   <!-- Main CSS -->
   <link
@@ -49,7 +52,10 @@
 
 <body>
 
-  <!-- HEADER -->
+  <!-- ==================================================
+       HEADER
+  =================================================== -->
+
   <header class="site-header">
 
     <nav class="navbar">
@@ -62,7 +68,10 @@
       </a>
 
 
-      <div class="nav-links">
+      <div
+        class="nav-links"
+        id="nav-links"
+      >
 
         <a href="#research">
           Research
@@ -88,6 +97,10 @@
           Contact
         </a>
 
+      </div>
+
+
+      <div class="nav-controls">
 
         <button
           id="theme-toggle"
@@ -98,6 +111,15 @@
           <i class="fa-regular fa-moon"></i>
         </button>
 
+
+        <button
+          id="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
       </div>
 
     </nav>
@@ -105,9 +127,13 @@
   </header>
 
 
+
   <main>
 
-    <!-- HERO -->
+    <!-- ==================================================
+         HERO
+    =================================================== -->
+
     <section
       id="home"
       class="hero reveal"
@@ -119,14 +145,17 @@
           Hi, I'm
         </p>
 
+
         <h1>
           Bimbara Rathnayake.
         </h1>
+
 
         <h2>
           Lecturer and researcher working across Artificial Intelligence,
           Machine Learning and Human–Computer Interaction.
         </h2>
+
 
         <p class="description">
           I am a Lecturer in the Department of Computer Science and Engineering
@@ -136,25 +165,20 @@
         </p>
 
 
-        <div class="focus-line">
+        <div class="focus-pills">
 
           <span>
+            <i class="fa-solid fa-brain"></i>
             Artificial Intelligence
           </span>
 
-          <span class="separator">
-            ·
-          </span>
-
           <span>
+            <i class="fa-solid fa-microchip"></i>
             Machine Learning
           </span>
 
-          <span class="separator">
-            ·
-          </span>
-
           <span>
+            <i class="fa-solid fa-user-group"></i>
             Human–Computer Interaction
           </span>
 
@@ -167,15 +191,11 @@
             href="#research"
             class="primary-button"
           >
-            See my research
+            Explore my research
+
+            <i class="fa-solid fa-arrow-down"></i>
           </a>
 
-          <a
-            href="#contact"
-            class="secondary-button"
-          >
-            Get in touch
-          </a>
 
           <a
             href="assets/Bimbara_Rathnayake_CV.pdf"
@@ -183,9 +203,17 @@
             target="_blank"
             rel="noopener noreferrer"
           >
-            CV
+            View CV
 
             <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+
+
+          <a
+            href="#contact"
+            class="secondary-button"
+          >
+            Contact me
           </a>
 
         </div>
@@ -193,11 +221,14 @@
       </div>
 
 
-      <!-- PROFILE IMAGE -->
+
+      <!-- PROFILE PHOTO -->
 
       <div class="hero-image">
 
-        <div class="photo-decoration">
+        <div class="photo-wrapper">
+
+          <div class="photo-glow"></div>
 
           <div class="photo-card">
 
@@ -217,27 +248,41 @@
 
 
 
-    <!-- RESEARCH -->
+    <!-- ==================================================
+         RESEARCH
+    =================================================== -->
 
     <section
       id="research"
       class="section reveal"
     >
 
-      <h2 class="section-title">
-        Research Interests
-      </h2>
+      <div class="section-heading">
+
+        <div>
+
+          <p class="section-kicker">
+            What I work on
+          </p>
+
+          <h2 class="section-title">
+            Research Interests
+          </h2>
+
+        </div>
+
+      </div>
 
 
       <div class="research-grid">
 
 
-        <!-- Human-Centred AI -->
-
         <article class="research-item">
 
-          <div class="research-icon human-ai-icon">
+          <div class="research-icon research-icon-blue">
+
             <i class="fa-solid fa-user-group"></i>
+
           </div>
 
           <h3>
@@ -252,12 +297,13 @@
         </article>
 
 
-        <!-- Assistive Technologies -->
 
         <article class="research-item">
 
-          <div class="research-icon assistive-icon">
+          <div class="research-icon research-icon-red">
+
             <i class="fa-solid fa-hand-holding-heart"></i>
+
           </div>
 
           <h3>
@@ -272,12 +318,13 @@
         </article>
 
 
-        <!-- Biomedical AI -->
 
         <article class="research-item">
 
-          <div class="research-icon biomedical-icon">
+          <div class="research-icon research-icon-green">
+
             <i class="fa-solid fa-heart-pulse"></i>
+
           </div>
 
           <h3>
@@ -286,18 +333,19 @@
 
           <p>
             Machine learning and computer vision for medical imaging,
-            biomedical signals and healthcare-related applications.
+            biomedical signals and healthcare applications.
           </p>
 
         </article>
 
 
-        <!-- Machine Learning -->
 
         <article class="research-item">
 
-          <div class="research-icon machine-learning-icon">
+          <div class="research-icon research-icon-purple">
+
             <i class="fa-solid fa-brain"></i>
+
           </div>
 
           <h3>
@@ -317,33 +365,66 @@
 
 
 
-    <!-- PUBLICATIONS -->
+    <!-- ==================================================
+         PUBLICATIONS
+    =================================================== -->
 
     <section
       id="publications"
       class="section reveal"
     >
 
-      <h2 class="section-title">
-        Publications
-      </h2>
+      <div class="section-heading">
+
+        <div>
+
+          <p class="section-kicker">
+            Selected work
+          </p>
+
+          <h2 class="section-title">
+            Publications
+          </h2>
+
+        </div>
 
 
-      <!-- Publication 1 -->
+        <a
+          href="https://scholar.google.com/citations?user=XJStk68AAAAJ&hl=en"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="section-action"
+        >
+          Google Scholar
 
-      <article class="publication">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
 
-        <span class="date-column">
+      </div>
+
+
+
+      <!-- PUBLICATION 1 -->
+
+      <article class="publication-card">
+
+        <div class="publication-year">
           2025
-        </span>
+        </div>
 
 
-        <div class="entry-content">
+        <div class="publication-main">
+
+          <span class="publication-type">
+            Conference Paper
+          </span>
+
 
           <h3>
             Improving Accuracy and Efficiency of Gene Expression Data Analysis
             Using an Ensemble of GSOM and Hierarchical Clustering
           </h3>
+
 
           <p class="authors">
             <strong>Bimbara Rathnayake</strong>,
@@ -352,31 +433,63 @@
             D. Herath
           </p>
 
-          <p class="muted">
+
+          <p class="publication-venue">
             IEEE International Conference on Industrial and
             Information Systems (ICIIS 2025)
           </p>
+
+
+          <div class="publication-actions">
+
+            <a
+              href="https://scholar.google.com/scholar?q=Improving+Accuracy+and+Efficiency+of+Gene+Expression+Data+Analysis+Using+an+Ensemble+of+GSOM+and+Hierarchical+Clustering"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-solid fa-file-lines"></i>
+              Find paper
+            </a>
+
+
+            <a
+              href="https://scholar.google.com/citations?user=XJStk68AAAAJ&hl=en"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-solid fa-graduation-cap"></i>
+              Scholar
+            </a>
+
+          </div>
 
         </div>
 
       </article>
 
 
-      <!-- Publication 2 -->
 
-      <article class="publication">
+      <!-- PUBLICATION 2 -->
 
-        <span class="date-column">
+      <article class="publication-card">
+
+        <div class="publication-year">
           2025
-        </span>
+        </div>
 
 
-        <div class="entry-content">
+        <div class="publication-main">
+
+          <span class="publication-type">
+            Conference Paper
+          </span>
+
 
           <h3>
             Uncovering Hidden Temporal Patterns in T20I Cricket
             Through Ball-by-Ball Data Analysis
           </h3>
+
 
           <p class="authors">
             C. Adhikari,
@@ -387,10 +500,35 @@
             D. Herath
           </p>
 
-          <p class="muted">
+
+          <p class="publication-venue">
             International Conference on Advances in Technology
             and Computing (ICATC 2025)
           </p>
+
+
+          <div class="publication-actions">
+
+            <a
+              href="https://scholar.google.com/scholar?q=Uncovering+Hidden+Temporal+Patterns+in+T20I+Cricket+Through+Ball-by-Ball+Data+Analysis"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-solid fa-file-lines"></i>
+              Find paper
+            </a>
+
+
+            <a
+              href="https://scholar.google.com/citations?user=XJStk68AAAAJ&hl=en"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-solid fa-graduation-cap"></i>
+              Scholar
+            </a>
+
+          </div>
 
         </div>
 
@@ -400,344 +538,531 @@
 
 
 
-    <!-- EDUCATION -->
+    <!-- ==================================================
+         EDUCATION
+    =================================================== -->
 
     <section
       id="education"
       class="section reveal"
     >
 
-      <h2 class="section-title">
-        Education
-      </h2>
+      <div class="section-heading">
+
+        <div>
+
+          <p class="section-kicker">
+            Academic background
+          </p>
+
+          <h2 class="section-title">
+            Education
+          </h2>
+
+        </div>
+
+      </div>
 
 
-      <!-- University of Peradeniya -->
-
-      <article class="timeline-item">
-
-        <span class="date-column">
-          Mar 2021 – Aug 2025
-        </span>
+      <div class="education-grid">
 
 
-        <div class="institution-entry">
+        <!-- UNIVERSITY -->
 
-          <div class="institution-logo">
+        <article class="education-card">
 
-            <img
-              src="assets/logos/peradeniya.png"
-              alt="University of Peradeniya logo"
-            >
+          <div class="education-top">
+
+            <div class="institution-logo large-logo">
+
+              <img
+                src="assets/logos/peradeniya.png"
+                alt="University of Peradeniya logo"
+              >
+
+            </div>
+
+
+            <span class="date-pill">
+              Mar 2021 – Aug 2025
+            </span>
 
           </div>
 
 
-          <div class="entry-content">
-
-            <h3>
-              University of Peradeniya
-            </h3>
+          <h3>
+            University of Peradeniya
+          </h3>
 
 
-            <!-- Institutional Profile -->
-
-            <a
-              href="https://people.ce.pdn.ac.lk/students/e19/324/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="institution-profile-link"
-            >
-              University Profile
-
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
+          <p class="degree">
+            B.Sc. Engineering (Hons)
+            <br>
+            Computer Engineering
+          </p>
 
 
-            <p class="entry-subtitle">
-              B.Sc. Engineering (Hons) — Computer Engineering
-            </p>
+          <div class="achievement-row">
 
-
-            <p class="muted">
+            <span>
               First Class Honours
-              <span class="dot">·</span>
+            </span>
+
+            <span>
               CGPA 3.8/4.0
-              <span class="dot">·</span>
+            </span>
+
+            <span>
               Final Year GPA 4.0/4.0
-            </p>
-
-          </div>
-
-        </div>
-
-      </article>
-
-
-      <!-- Maliyadeva -->
-
-      <article class="timeline-item">
-
-        <span class="date-column">
-          Jan 2006 – Aug 2019
-        </span>
-
-
-        <div class="institution-entry">
-
-          <div class="institution-logo">
-
-            <img
-              src="assets/logos/maliyadeva.png"
-              alt="Maliyadeva Girls' College logo"
-            >
+            </span>
 
           </div>
 
 
-          <div class="entry-content">
+          <a
+            href="https://people.ce.pdn.ac.lk/students/e19/324/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="institution-profile-link"
+          >
+            University Profile
 
-            <h3>
-              Maliyadeva Girls' College, Kurunegala
-            </h3>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
 
-            <p class="entry-subtitle">
-              G.C.E. Advanced Level — Physical Science Stream
-            </p>
+        </article>
 
-            <p class="muted">
+
+
+        <!-- SCHOOL -->
+
+        <article class="education-card">
+
+          <div class="education-top">
+
+            <div class="institution-logo large-logo">
+
+              <img
+                src="assets/logos/maliyadeva.png"
+                alt="Maliyadeva Girls' College logo"
+              >
+
+            </div>
+
+
+            <span class="date-pill">
+              Jan 2006 – Aug 2019
+            </span>
+
+          </div>
+
+
+          <h3>
+            Maliyadeva Girls' College
+          </h3>
+
+
+          <p class="degree">
+            G.C.E. Advanced Level
+            <br>
+            Physical Science Stream
+          </p>
+
+
+          <div class="achievement-row">
+
+            <span>
               Combined Mathematics
-              <span class="dot">·</span>
-              Chemistry
-              <span class="dot">·</span>
-              Physics
-            </p>
+            </span>
 
-            <p class="muted">
-              AAA — Distinction Pass
-              <span class="dot">·</span>
-              Z-Score 2.1608
-            </p>
+            <span>
+              Chemistry
+            </span>
+
+            <span>
+              Physics
+            </span>
 
           </div>
 
-        </div>
 
-      </article>
+          <p class="education-result">
+            AAA · Z-Score 2.1608
+          </p>
+
+        </article>
+
+      </div>
 
     </section>
 
 
 
-    <!-- EXPERIENCE -->
+    <!-- ==================================================
+         EXPERIENCE
+    =================================================== -->
 
     <section
       id="experience"
       class="section reveal"
     >
 
-      <h2 class="section-title">
-        Experience
-      </h2>
+      <div class="section-heading">
+
+        <div>
+
+          <p class="section-kicker">
+            Research & teaching
+          </p>
+
+          <h2 class="section-title">
+            Experience
+          </h2>
+
+        </div>
+
+      </div>
+
 
 
       <!-- RESEARCH EXPERIENCE -->
 
-      <div class="experience-group">
+      <div class="experience-section">
 
-        <div class="group-heading">
+        <div class="experience-section-heading">
 
-          <h3>
-            Research Experience
-          </h3>
+          <div class="experience-heading-icon blue-heading">
+
+            <i class="fa-solid fa-flask"></i>
+
+          </div>
+
+
+          <div>
+
+            <h3>
+              Research Experience
+            </h3>
+
+            <p>
+              Research across computer vision, biomedical AI,
+              machine learning and assistive technology.
+            </p>
+
+          </div>
 
         </div>
 
 
-        <!-- Graduate Researcher -->
 
-        <article class="timeline-item">
-
-          <span class="date-column">
-            Feb 2026 – Present
-          </span>
+        <div class="timeline">
 
 
-          <div class="institution-entry">
+          <!-- MORATUWA -->
 
-            <div class="institution-logo">
+          <article class="timeline-entry">
 
-              <img
-                src="assets/logos/moratuwa.png"
-                alt="University of Moratuwa logo"
-              >
-
-            </div>
+            <div class="timeline-node node-blue"></div>
 
 
-            <div class="entry-content">
+            <div class="experience-card">
 
-              <h3>
-                Graduate Researcher
-              </h3>
+              <div class="experience-card-top">
 
-              <p class="entry-subtitle">
-                Department of Computer Science and Engineering
-                <br>
-                University of Moratuwa
-              </p>
+                <div class="experience-identity">
 
-              <p class="muted">
+                  <div class="institution-logo">
+
+                    <img
+                      src="assets/logos/moratuwa.png"
+                      alt="University of Moratuwa logo"
+                    >
+
+                  </div>
+
+
+                  <div>
+
+                    <h4>
+                      Graduate Researcher
+                    </h4>
+
+                    <p>
+                      Department of Computer Science and Engineering
+                      <br>
+                      University of Moratuwa
+                    </p>
+
+                  </div>
+
+                </div>
+
+
+                <span class="date-pill">
+                  Feb 2026 – Present
+                </span>
+
+              </div>
+
+
+              <p class="experience-description">
                 Researching robustness and generalisation in deep segmentation
                 models for food image analysis, including evaluation under
                 noise, illumination, compression and domain shifts.
               </p>
 
-            </div>
 
-          </div>
+              <div class="topic-tags">
 
-        </article>
+                <span>
+                  Computer Vision
+                </span>
 
+                <span>
+                  Robust Segmentation
+                </span>
 
-        <!-- Volunteer Researcher -->
+                <span>
+                  Deep Learning
+                </span>
 
-        <article class="timeline-item">
-
-          <span class="date-column">
-            Aug 2025 – Present
-          </span>
-
-
-          <div class="institution-entry">
-
-            <div class="institution-logo">
-
-              <img
-                src="assets/logos/peradeniya.png"
-                alt="University of Peradeniya logo"
-              >
+              </div>
 
             </div>
 
+          </article>
 
-            <div class="entry-content">
 
-              <h3>
-                Volunteer Researcher
-              </h3>
 
-              <p class="entry-subtitle">
-                Multidisciplinary AI Research Centre (MARC)
-                <br>
-                University of Peradeniya
-              </p>
+          <!-- MARC -->
 
-              <p class="muted">
-                Researching inferior alveolar nerve segmentation in
-                3D dental CBCT images, with a focus on continuity-aware
+          <article class="timeline-entry">
+
+            <div class="timeline-node node-green"></div>
+
+
+            <div class="experience-card">
+
+              <div class="experience-card-top">
+
+                <div class="experience-identity">
+
+                  <div class="institution-logo">
+
+                    <img
+                      src="assets/logos/peradeniya.png"
+                      alt="University of Peradeniya logo"
+                    >
+
+                  </div>
+
+
+                  <div>
+
+                    <h4>
+                      Volunteer Researcher
+                    </h4>
+
+                    <p>
+                      Multidisciplinary AI Research Centre (MARC)
+                      <br>
+                      University of Peradeniya
+                    </p>
+
+                  </div>
+
+                </div>
+
+
+                <span class="date-pill">
+                  Aug 2025 – Present
+                </span>
+
+              </div>
+
+
+              <p class="experience-description">
+                Researching inferior alveolar nerve segmentation
+                in 3D dental CBCT images, with a focus on continuity-aware
                 post-processing and robustness under clinically variable
                 imaging conditions.
               </p>
 
-            </div>
 
-          </div>
+              <div class="topic-tags">
 
-        </article>
+                <span>
+                  Medical Imaging
+                </span>
 
+                <span>
+                  3D CBCT
+                </span>
 
-        <!-- Undergraduate Research -->
+                <span>
+                  Segmentation
+                </span>
 
-        <article class="timeline-item">
-
-          <span class="date-column">
-            Jan 2025 – Present
-          </span>
-
-
-          <div class="institution-entry">
-
-            <div class="institution-logo">
-
-              <img
-                src="assets/logos/peradeniya.png"
-                alt="University of Peradeniya logo"
-              >
+              </div>
 
             </div>
 
+          </article>
 
-            <div class="entry-content">
 
-              <h3>
-                Undergraduate Research Thesis
-              </h3>
 
-              <p class="entry-subtitle">
-                Department of Computer Engineering
-                <br>
-                University of Peradeniya
-              </p>
+          <!-- UNDERGRADUATE RESEARCH -->
 
-              <p class="muted">
+          <article class="timeline-entry">
+
+            <div class="timeline-node node-purple"></div>
+
+
+            <div class="experience-card">
+
+              <div class="experience-card-top">
+
+                <div class="experience-identity">
+
+                  <div class="institution-logo">
+
+                    <img
+                      src="assets/logos/peradeniya.png"
+                      alt="University of Peradeniya logo"
+                    >
+
+                  </div>
+
+
+                  <div>
+
+                    <h4>
+                      Undergraduate Research Thesis
+                    </h4>
+
+                    <p>
+                      Department of Computer Engineering
+                      <br>
+                      University of Peradeniya
+                    </p>
+
+                  </div>
+
+                </div>
+
+
+                <span class="date-pill">
+                  Jan 2025 – Present
+                </span>
+
+              </div>
+
+
+              <p class="experience-description">
                 Developed a GSOM-based clustering framework integrating
                 Data Skeleton Modeling, idionomic modelling and hierarchical
                 clustering for interpretable multi-level data analysis.
               </p>
 
-            </div>
 
-          </div>
+              <div class="topic-tags">
 
-        </article>
+                <span>
+                  GSOM
+                </span>
 
+                <span>
+                  Clustering
+                </span>
 
-        <!-- Melbourne -->
+                <span>
+                  Interpretable ML
+                </span>
 
-        <article class="timeline-item">
-
-          <span class="date-column">
-            Jul 2024 – Dec 2024
-          </span>
-
-
-          <div class="institution-entry">
-
-            <div class="institution-logo">
-
-              <img
-                src="assets/logos/melbourne.png"
-                alt="The University of Melbourne logo"
-              >
+              </div>
 
             </div>
 
+          </article>
 
-            <div class="entry-content">
 
-              <h3>
-                Research Intern
-              </h3>
 
-              <p class="entry-subtitle">
-                Department of Biomedical Engineering
-                <br>
-                The University of Melbourne
-              </p>
+          <!-- MELBOURNE -->
 
-              <p class="muted">
+          <article class="timeline-entry">
+
+            <div class="timeline-node node-orange"></div>
+
+
+            <div class="experience-card">
+
+              <div class="experience-card-top">
+
+                <div class="experience-identity">
+
+                  <div class="institution-logo">
+
+                    <img
+                      src="assets/logos/melbourne.png"
+                      alt="The University of Melbourne logo"
+                    >
+
+                  </div>
+
+
+                  <div>
+
+                    <h4>
+                      Research Intern
+                    </h4>
+
+                    <p>
+                      Department of Biomedical Engineering
+                      <br>
+                      The University of Melbourne
+                    </p>
+
+                  </div>
+
+                </div>
+
+
+                <span class="date-pill">
+                  Jul 2024 – Dec 2024
+                </span>
+
+              </div>
+
+
+              <p class="experience-description">
                 Developed accessible gaming controllers and
                 accelerometer-based gesture recognition systems
                 for children with cerebral palsy, with attention
                 to usability, safety and ergonomic design.
               </p>
 
+
+              <div class="topic-tags">
+
+                <span>
+                  Assistive Technology
+                </span>
+
+                <span>
+                  Gesture Recognition
+                </span>
+
+                <span>
+                  HCI
+                </span>
+
+              </div>
+
             </div>
 
-          </div>
+          </article>
 
-        </article>
+        </div>
 
       </div>
 
@@ -745,154 +1070,269 @@
 
       <!-- ACADEMIC EXPERIENCE -->
 
-      <div class="experience-group">
+      <div class="experience-section">
 
-        <div class="group-heading">
+        <div class="experience-section-heading">
 
-          <h3>
-            Academic Experience
-          </h3>
+          <div class="experience-heading-icon purple-heading">
+
+            <i class="fa-solid fa-chalkboard-user"></i>
+
+          </div>
+
+
+          <div>
+
+            <h3>
+              Academic Experience
+            </h3>
+
+            <p>
+              University teaching, tutorials, laboratories,
+              assessment and course support.
+            </p>
+
+          </div>
 
         </div>
 
 
-        <!-- Lecturer -->
 
-        <article class="timeline-item">
-
-          <span class="date-column">
-            Dec 2025 – Present
-          </span>
+        <div class="timeline">
 
 
-          <div class="institution-entry">
+          <!-- LECTURER -->
 
-            <div class="institution-logo">
+          <article class="timeline-entry">
 
-              <img
-                src="assets/logos/moratuwa.png"
-                alt="University of Moratuwa logo"
-              >
+            <div class="timeline-node node-blue"></div>
+
+
+            <div class="experience-card">
+
+              <div class="experience-card-top">
+
+                <div class="experience-identity">
+
+                  <div class="institution-logo">
+
+                    <img
+                      src="assets/logos/moratuwa.png"
+                      alt="University of Moratuwa logo"
+                    >
+
+                  </div>
+
+
+                  <div>
+
+                    <h4>
+                      Lecturer
+                    </h4>
+
+                    <p>
+                      Department of Computer Science and Engineering
+                      <br>
+                      University of Moratuwa
+                    </p>
+
+                  </div>
+
+                </div>
+
+
+                <span class="date-pill">
+                  Dec 2025 – Present
+                </span>
+
+              </div>
+
+
+              <p class="experience-description">
+                Delivering lectures and preparing course materials,
+                conducting laboratories and supporting student assessment.
+              </p>
+
+
+              <div class="topic-tags teaching-tags">
+
+                <span>
+                  Programming Fundamentals
+                </span>
+
+                <span>
+                  Data Structures & Algorithms
+                </span>
+
+              </div>
 
             </div>
 
+          </article>
 
-            <div class="entry-content">
 
-              <h3>
-                Lecturer
-              </h3>
 
-              <p class="entry-subtitle">
-                Department of Computer Science and Engineering
-                <br>
-                University of Moratuwa
+          <!-- TA -->
+
+          <article class="timeline-entry">
+
+            <div class="timeline-node node-purple"></div>
+
+
+            <div class="experience-card">
+
+              <div class="experience-card-top">
+
+                <div class="experience-identity">
+
+                  <div class="institution-logo">
+
+                    <img
+                      src="assets/logos/peradeniya.png"
+                      alt="University of Peradeniya logo"
+                    >
+
+                  </div>
+
+
+                  <div>
+
+                    <h4>
+                      Teaching Assistant
+                    </h4>
+
+                    <p>
+                      Department of Computer Engineering
+                      <br>
+                      University of Peradeniya
+                    </p>
+
+                  </div>
+
+                </div>
+
+
+                <span class="date-pill">
+                  Aug 2025 – Dec 2025
+                </span>
+
+              </div>
+
+
+              <p class="experience-description">
+                Supported undergraduate teaching, laboratories,
+                tutorials and assessment activities.
               </p>
 
-              <p class="muted">
-                Delivering lectures and preparing course materials for
-                Programming Fundamentals and Data Structures and Algorithms,
-                while conducting laboratories and assessments.
-              </p>
+
+              <div class="topic-tags teaching-tags">
+
+                <span>
+                  Machine Learning
+                </span>
+
+                <span>
+                  Computer Architecture
+                </span>
+
+                <span>
+                  Data Structures
+                </span>
+
+                <span>
+                  Programming for Engineers
+                </span>
+
+              </div>
 
             </div>
 
-          </div>
-
-        </article>
+          </article>
 
 
-        <!-- Teaching Assistant -->
 
-        <article class="timeline-item">
+          <!-- UNDERGRADUATE TA -->
 
-          <span class="date-column">
-            Aug 2025 – Dec 2025
-          </span>
+          <article class="timeline-entry">
+
+            <div class="timeline-node node-green"></div>
 
 
-          <div class="institution-entry">
+            <div class="experience-card">
 
-            <div class="institution-logo">
+              <div class="experience-card-top">
 
-              <img
-                src="assets/logos/peradeniya.png"
-                alt="University of Peradeniya logo"
-              >
+                <div class="experience-identity">
+
+                  <div class="institution-logo">
+
+                    <img
+                      src="assets/logos/peradeniya.png"
+                      alt="University of Peradeniya logo"
+                    >
+
+                  </div>
+
+
+                  <div>
+
+                    <h4>
+                      Undergraduate Teaching Assistant
+                    </h4>
+
+                    <p>
+                      Department of Computer Engineering
+                      <br>
+                      University of Peradeniya
+                    </p>
+
+                  </div>
+
+                </div>
+
+
+                <span class="date-pill">
+                  Jan 2023 – Aug 2025
+                </span>
+
+              </div>
+
+
+              <p class="experience-description">
+                Assisted with laboratory sessions and tutorials
+                across undergraduate computing courses.
+              </p>
+
+
+              <div class="topic-tags teaching-tags">
+
+                <span>
+                  Computing
+                </span>
+
+                <span>
+                  Communication Networks
+                </span>
+
+                <span>
+                  Computer Architecture
+                </span>
+
+                <span>
+                  ML & Data Mining
+                </span>
+
+                <span>
+                  Data Structures & Algorithms
+                </span>
+
+              </div>
 
             </div>
 
+          </article>
 
-            <div class="entry-content">
-
-              <h3>
-                Teaching Assistant
-              </h3>
-
-              <p class="entry-subtitle">
-                Department of Computer Engineering
-                <br>
-                University of Peradeniya
-              </p>
-
-              <p class="muted">
-                Supported undergraduate teaching in Machine Learning,
-                Computer Architecture, Data Structures and Programming
-                for Engineers.
-              </p>
-
-            </div>
-
-          </div>
-
-        </article>
-
-
-        <!-- Undergraduate Teaching Assistant -->
-
-        <article class="timeline-item">
-
-          <span class="date-column">
-            Jan 2023 – Aug 2025
-          </span>
-
-
-          <div class="institution-entry">
-
-            <div class="institution-logo">
-
-              <img
-                src="assets/logos/peradeniya.png"
-                alt="University of Peradeniya logo"
-              >
-
-            </div>
-
-
-            <div class="entry-content">
-
-              <h3>
-                Undergraduate Teaching Assistant
-              </h3>
-
-              <p class="entry-subtitle">
-                Department of Computer Engineering
-                <br>
-                University of Peradeniya
-              </p>
-
-              <p class="muted">
-                Assisted with laboratories and tutorials across Computing,
-                Computer Communication Networks, Computer Architecture,
-                Machine Learning and Data Mining, and Data Structures
-                and Algorithms.
-              </p>
-
-            </div>
-
-          </div>
-
-        </article>
+        </div>
 
       </div>
 
@@ -900,119 +1340,144 @@
 
 
 
-    <!-- ACADEMIC SERVICE -->
+    <!-- ==================================================
+         ACADEMIC SERVICE
+    =================================================== -->
 
     <section
       id="service"
       class="section reveal"
     >
 
-      <h2 class="section-title">
-        Academic Service
-      </h2>
+      <div class="section-heading">
+
+        <div>
+
+          <p class="section-kicker">
+            Professional contribution
+          </p>
+
+          <h2 class="section-title">
+            Academic Service
+          </h2>
+
+        </div>
+
+      </div>
 
 
       <div class="service-grid">
 
 
-        <!-- ADScAI -->
-
         <article class="service-card">
 
-          <div class="service-icon service-icon-blue">
+          <div class="service-icon service-blue">
+
             <i class="fa-solid fa-users-gear"></i>
-          </div>
-
-          <div class="service-content">
-
-            <div class="service-meta">
-              Mar 2026 – Apr 2026
-            </div>
-
-            <h3>
-              Project Manager — Undergraduate Research Track
-            </h3>
-
-            <p class="service-organisation">
-              ADScAI Conference
-              <br>
-              Department of Computer Science and Engineering,
-              University of Moratuwa
-            </p>
-
-            <p class="muted">
-              Coordinated reviewer assignments, submissions and review
-              workflows using OpenReview, while supporting paper evaluation
-              and conference organisation.
-            </p>
 
           </div>
+
+
+          <span class="service-date">
+            Mar – Apr 2026
+          </span>
+
+
+          <h3>
+            Project Manager
+          </h3>
+
+
+          <h4>
+            Undergraduate Research Track
+          </h4>
+
+
+          <p class="service-organisation">
+            ADScAI Conference · University of Moratuwa
+          </p>
+
+
+          <p>
+            Coordinated reviewer assignments, submissions and
+            review workflows using OpenReview.
+          </p>
 
         </article>
 
 
-        <!-- MERCon -->
 
         <article class="service-card">
 
-          <div class="service-icon service-icon-purple">
+          <div class="service-icon service-purple">
+
             <i class="fa-solid fa-diagram-project"></i>
-          </div>
-
-          <div class="service-content">
-
-            <div class="service-meta">
-              2026 – Present
-            </div>
-
-            <h3>
-              Project Manager — Computer Vision Track
-            </h3>
-
-            <p class="service-organisation">
-              MERCon 2026
-              <br>
-              University of Moratuwa
-            </p>
-
-            <p class="muted">
-              Supporting submission management, reviewer coordination
-              and track-level organisation for the Computer Vision Track.
-            </p>
 
           </div>
+
+
+          <span class="service-date">
+            2026 – Present
+          </span>
+
+
+          <h3>
+            Project Manager
+          </h3>
+
+
+          <h4>
+            Computer Vision Track
+          </h4>
+
+
+          <p class="service-organisation">
+            MERCon 2026 · University of Moratuwa
+          </p>
+
+
+          <p>
+            Supporting paper submission management, reviewer
+            coordination and track-level organisation.
+          </p>
 
         </article>
 
 
-        <!-- Reviewer -->
 
         <article class="service-card">
 
-          <div class="service-icon service-icon-green">
+          <div class="service-icon service-green">
+
             <i class="fa-solid fa-file-circle-check"></i>
-          </div>
-
-          <div class="service-content">
-
-            <div class="service-meta">
-              2026
-            </div>
-
-            <h3>
-              Reviewer
-            </h3>
-
-            <p class="service-organisation">
-              ADScAI Conference · MERCon
-            </p>
-
-            <p class="muted">
-              Reviewer for the ADScAI Undergraduate Research Track and
-              MERCon Data Science and AI and Software Engineering tracks.
-            </p>
 
           </div>
+
+
+          <span class="service-date">
+            2026
+          </span>
+
+
+          <h3>
+            Reviewer
+          </h3>
+
+
+          <h4>
+            Conference Peer Review
+          </h4>
+
+
+          <p class="service-organisation">
+            ADScAI · MERCon
+          </p>
+
+
+          <p>
+            Reviewer for undergraduate research, Data Science
+            and AI, and Software Engineering tracks.
+          </p>
 
         </article>
 
@@ -1022,98 +1487,123 @@
 
 
 
-    <!-- CONTACT -->
+    <!-- ==================================================
+         CONTACT
+    =================================================== -->
 
     <section
       id="contact"
-      class="section contact reveal"
+      class="section contact-section reveal"
     >
 
-      <h2 class="section-title">
-        Get in touch
-      </h2>
+      <div class="contact-card">
+
+        <div class="contact-content">
+
+          <p class="section-kicker">
+            Let's connect
+          </p>
 
 
-      <p class="contact-text">
-
-        Feel free to email me at
-
-        <a
-          href="mailto:bimbara@cse.mrt.ac.lk"
-          class="contact-link"
-        >
-          bimbara@cse.mrt.ac.lk
-        </a>
-
-        or connect with me on
-
-        <a
-          href="https://www.linkedin.com/in/bimbara-rathnayake/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="contact-link"
-        >
-          LinkedIn
-        </a>.
-
-      </p>
+          <h2>
+            Get in touch
+          </h2>
 
 
-      <div class="socials">
+          <p>
+            Feel free to email me at
+
+            <a
+              href="mailto:bimbara@cse.mrt.ac.lk"
+              class="contact-inline-link"
+            >
+              bimbara@cse.mrt.ac.lk
+            </a>
+
+            or connect with me on
+
+            <a
+              href="https://www.linkedin.com/in/bimbara-rathnayake/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-inline-link"
+            >
+              LinkedIn
+            </a>.
+          </p>
+
+        </div>
 
 
-        <!-- Google Scholar -->
 
-        <a
-          href="https://scholar.google.com/citations?user=XJStk68AAAAJ&hl=en"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="social-icon scholar-icon"
-          aria-label="Google Scholar"
-          title="Google Scholar"
-        >
-          <i class="fa-solid fa-graduation-cap"></i>
-        </a>
+        <div class="contact-socials">
 
 
-        <!-- GitHub -->
+          <a
+            href="https://scholar.google.com/citations?user=XJStk68AAAAJ&hl=en"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-social scholar-social"
+          >
 
-        <a
-          href="https://github.com/Bimbara28"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="social-icon github-icon"
-          aria-label="GitHub"
-          title="GitHub"
-        >
-          <i class="fa-brands fa-github"></i>
-        </a>
+            <i class="fa-solid fa-graduation-cap"></i>
 
+            <span>
+              Google Scholar
+            </span>
 
-        <!-- LinkedIn -->
-
-        <a
-          href="https://www.linkedin.com/in/bimbara-rathnayake/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="social-icon linkedin-icon"
-          aria-label="LinkedIn"
-          title="LinkedIn"
-        >
-          <i class="fa-brands fa-linkedin-in"></i>
-        </a>
+          </a>
 
 
-        <!-- Email -->
 
-        <a
-          href="mailto:bimbara@cse.mrt.ac.lk"
-          class="social-icon email-icon"
-          aria-label="Email"
-          title="Email"
-        >
-          <i class="fa-regular fa-envelope"></i>
-        </a>
+          <a
+            href="https://github.com/Bimbara28"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-social github-social"
+          >
+
+            <i class="fa-brands fa-github"></i>
+
+            <span>
+              GitHub
+            </span>
+
+          </a>
+
+
+
+          <a
+            href="https://www.linkedin.com/in/bimbara-rathnayake/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-social linkedin-social"
+          >
+
+            <i class="fa-brands fa-linkedin-in"></i>
+
+            <span>
+              LinkedIn
+            </span>
+
+          </a>
+
+
+
+          <a
+            href="mailto:bimbara@cse.mrt.ac.lk"
+            class="contact-social email-social"
+          >
+
+            <i class="fa-regular fa-envelope"></i>
+
+            <span>
+              Email
+            </span>
+
+          </a>
+
+        </div>
 
       </div>
 
@@ -1122,7 +1612,10 @@
   </main>
 
 
-  <!-- FOOTER -->
+
+  <!-- ==================================================
+       FOOTER
+  =================================================== -->
 
   <footer>
 
@@ -1130,13 +1623,16 @@
       © 2026 Bimbara Rathnayake
     </p>
 
+
     <a
       href="#home"
       class="back-to-top"
-      aria-label="Back to top"
     >
+
       Back to top
+
       <i class="fa-solid fa-arrow-up"></i>
+
     </a>
 
   </footer>

@@ -1,90 +1,207 @@
-// -----------------------------------------------------
-// ENABLE JAVASCRIPT-ENHANCED STYLES
-// -----------------------------------------------------
+// =====================================================
+// ENABLE JAVASCRIPT FEATURES
+// =====================================================
 
 document.documentElement.classList.add("js");
 
 
 
-// -----------------------------------------------------
+// =====================================================
 // DARK / LIGHT THEME
-// -----------------------------------------------------
+// =====================================================
 
-const toggle = document.getElementById("theme-toggle");
-const icon = toggle.querySelector("i");
+const themeToggle =
+  document.getElementById("theme-toggle");
 
-const savedTheme = localStorage.getItem("theme");
+const themeIcon =
+  themeToggle.querySelector("i");
+
+const savedTheme =
+  localStorage.getItem("theme");
 
 
-// Apply saved theme
+
 if (savedTheme === "dark") {
 
   document.body.classList.add("dark");
 
-  icon.classList.remove("fa-moon");
-  icon.classList.add("fa-sun");
+  themeIcon.classList.remove(
+    "fa-moon"
+  );
+
+  themeIcon.classList.add(
+    "fa-sun"
+  );
 
 }
 
 
-// Toggle theme
-toggle.addEventListener("click", () => {
 
-  document.body.classList.toggle("dark");
+themeToggle.addEventListener(
+  "click",
+  () => {
 
-  const isDark =
-    document.body.classList.contains("dark");
-
-
-  if (isDark) {
-
-    icon.classList.remove("fa-moon");
-    icon.classList.add("fa-sun");
-
-    localStorage.setItem(
-      "theme",
+    document.body.classList.toggle(
       "dark"
     );
 
-  } else {
 
-    icon.classList.remove("fa-sun");
-    icon.classList.add("fa-moon");
+    const isDark =
+      document.body.classList.contains(
+        "dark"
+      );
 
-    localStorage.setItem(
-      "theme",
-      "light"
+
+    if (isDark) {
+
+      themeIcon.classList.remove(
+        "fa-moon"
+      );
+
+      themeIcon.classList.add(
+        "fa-sun"
+      );
+
+
+      localStorage.setItem(
+        "theme",
+        "dark"
+      );
+
+    } else {
+
+      themeIcon.classList.remove(
+        "fa-sun"
+      );
+
+      themeIcon.classList.add(
+        "fa-moon"
+      );
+
+
+      localStorage.setItem(
+        "theme",
+        "light"
+      );
+
+    }
+
+  }
+);
+
+
+
+// =====================================================
+// MOBILE MENU
+// =====================================================
+
+const menuToggle =
+  document.getElementById("menu-toggle");
+
+const navLinksContainer =
+  document.getElementById("nav-links");
+
+const menuIcon =
+  menuToggle.querySelector("i");
+
+
+
+menuToggle.addEventListener(
+  "click",
+  () => {
+
+    navLinksContainer.classList.toggle(
+      "open"
+    );
+
+
+    const menuOpen =
+      navLinksContainer.classList.contains(
+        "open"
+      );
+
+
+    menuIcon.classList.toggle(
+      "fa-bars",
+      !menuOpen
+    );
+
+
+    menuIcon.classList.toggle(
+      "fa-xmark",
+      menuOpen
     );
 
   }
-
-});
-
+);
 
 
-// -----------------------------------------------------
+
+document
+  .querySelectorAll(".nav-links a")
+  .forEach((link) => {
+
+    link.addEventListener(
+      "click",
+      () => {
+
+        navLinksContainer.classList.remove(
+          "open"
+        );
+
+
+        menuIcon.classList.add(
+          "fa-bars"
+        );
+
+
+        menuIcon.classList.remove(
+          "fa-xmark"
+        );
+
+      }
+    );
+
+  });
+
+
+
+// =====================================================
 // SCROLL REVEAL
-// -----------------------------------------------------
+// =====================================================
 
 const revealElements =
-  document.querySelectorAll(".reveal");
+  document.querySelectorAll(
+    ".reveal"
+  );
 
 
 const revealObserver =
   new IntersectionObserver(
     (entries, observer) => {
 
-      entries.forEach((entry) => {
+      entries.forEach(
+        (entry) => {
 
-        if (entry.isIntersecting) {
+          if (
+            entry.isIntersecting
+          ) {
 
-          entry.target.classList.add("is-visible");
+            entry.target
+              .classList
+              .add(
+                "is-visible"
+              );
 
-          observer.unobserve(entry.target);
+
+            observer.unobserve(
+              entry.target
+            );
+
+          }
 
         }
-
-      });
+      );
 
     },
     {
@@ -93,17 +210,22 @@ const revealObserver =
   );
 
 
-revealElements.forEach((element) => {
 
-  revealObserver.observe(element);
+revealElements.forEach(
+  (element) => {
 
-});
+    revealObserver.observe(
+      element
+    );
+
+  }
+);
 
 
 
-// -----------------------------------------------------
+// =====================================================
 // ACTIVE NAVIGATION LINK
-// -----------------------------------------------------
+// =====================================================
 
 const sections =
   document.querySelectorAll(
@@ -111,7 +233,7 @@ const sections =
   );
 
 
-const navLinks =
+const navigationLinks =
   document.querySelectorAll(
     '.nav-links a[href^="#"]'
   );
@@ -121,44 +243,63 @@ const sectionObserver =
   new IntersectionObserver(
     (entries) => {
 
-      entries.forEach((entry) => {
+      entries.forEach(
+        (entry) => {
 
-        if (!entry.isIntersecting) {
-          return;
-        }
-
-
-        const currentId =
-          entry.target.getAttribute("id");
-
-
-        navLinks.forEach((link) => {
-
-          const targetId =
-            link
-              .getAttribute("href")
-              .replace("#", "");
+          if (
+            !entry.isIntersecting
+          ) {
+            return;
+          }
 
 
-          link.classList.toggle(
-            "active",
-            targetId === currentId
+          const currentId =
+            entry.target.id;
+
+
+          navigationLinks.forEach(
+            (link) => {
+
+              const targetId =
+                link
+                  .getAttribute(
+                    "href"
+                  )
+                  .replace(
+                    "#",
+                    ""
+                  );
+
+
+              link.classList.toggle(
+                "active",
+                targetId ===
+                  currentId
+              );
+
+            }
           );
 
-        });
-
-      });
+        }
+      );
 
     },
     {
-      rootMargin: "-35% 0px -55% 0px",
+      rootMargin:
+        "-34% 0px -56% 0px",
+
       threshold: 0
     }
   );
 
 
-sections.forEach((section) => {
 
-  sectionObserver.observe(section);
+sections.forEach(
+  (section) => {
 
-});
+    sectionObserver.observe(
+      section
+    );
+
+  }
+);
