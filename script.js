@@ -1,3 +1,15 @@
+// -----------------------------------------------------
+// ENABLE JAVASCRIPT-ENHANCED STYLES
+// -----------------------------------------------------
+
+document.documentElement.classList.add("js");
+
+
+
+// -----------------------------------------------------
+// DARK / LIGHT THEME
+// -----------------------------------------------------
+
 const toggle = document.getElementById("theme-toggle");
 const icon = toggle.querySelector("i");
 
@@ -45,5 +57,108 @@ toggle.addEventListener("click", () => {
     );
 
   }
+
+});
+
+
+
+// -----------------------------------------------------
+// SCROLL REVEAL
+// -----------------------------------------------------
+
+const revealElements =
+  document.querySelectorAll(".reveal");
+
+
+const revealObserver =
+  new IntersectionObserver(
+    (entries, observer) => {
+
+      entries.forEach((entry) => {
+
+        if (entry.isIntersecting) {
+
+          entry.target.classList.add("is-visible");
+
+          observer.unobserve(entry.target);
+
+        }
+
+      });
+
+    },
+    {
+      threshold: 0.08
+    }
+  );
+
+
+revealElements.forEach((element) => {
+
+  revealObserver.observe(element);
+
+});
+
+
+
+// -----------------------------------------------------
+// ACTIVE NAVIGATION LINK
+// -----------------------------------------------------
+
+const sections =
+  document.querySelectorAll(
+    "main section[id]"
+  );
+
+
+const navLinks =
+  document.querySelectorAll(
+    '.nav-links a[href^="#"]'
+  );
+
+
+const sectionObserver =
+  new IntersectionObserver(
+    (entries) => {
+
+      entries.forEach((entry) => {
+
+        if (!entry.isIntersecting) {
+          return;
+        }
+
+
+        const currentId =
+          entry.target.getAttribute("id");
+
+
+        navLinks.forEach((link) => {
+
+          const targetId =
+            link
+              .getAttribute("href")
+              .replace("#", "");
+
+
+          link.classList.toggle(
+            "active",
+            targetId === currentId
+          );
+
+        });
+
+      });
+
+    },
+    {
+      rootMargin: "-35% 0px -55% 0px",
+      threshold: 0
+    }
+  );
+
+
+sections.forEach((section) => {
+
+  sectionObserver.observe(section);
 
 });
