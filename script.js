@@ -20,7 +20,6 @@ const savedTheme =
   localStorage.getItem("theme");
 
 
-
 if (savedTheme === "dark") {
 
   document.body.classList.add("dark");
@@ -34,7 +33,6 @@ if (savedTheme === "dark") {
   );
 
 }
-
 
 
 themeToggle.addEventListener(
@@ -103,7 +101,6 @@ const navLinksContainer =
 
 const menuIcon =
   menuToggle.querySelector("i");
-
 
 
 menuToggle.addEventListener(
@@ -210,7 +207,6 @@ const revealObserver =
   );
 
 
-
 revealElements.forEach(
   (element) => {
 
@@ -273,8 +269,7 @@ const sectionObserver =
 
               link.classList.toggle(
                 "active",
-                targetId ===
-                  currentId
+                targetId === currentId
               );
 
             }
@@ -291,7 +286,6 @@ const sectionObserver =
       threshold: 0
     }
   );
-
 
 
 sections.forEach(

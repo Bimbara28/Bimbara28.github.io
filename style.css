@@ -153,11 +153,9 @@ body.dark .site-header {
   position: relative;
 
   max-width: 1160px;
-
   min-height: 74px;
 
   margin: 0 auto;
-
   padding: 0 30px;
 
   display: flex;
@@ -334,8 +332,6 @@ main {
   letter-spacing: -0.4px;
 }
 
-
-/* SMALLER NAME */
 
 .hero h1 {
   margin: 0 0 20px;
@@ -757,48 +753,56 @@ main {
 
 .research-icon-blue {
   color: #4667bd;
+
   background: #edf2ff;
 }
 
 
 .research-icon-red {
   color: #b75c69;
+
   background: #fff0f2;
 }
 
 
 .research-icon-green {
   color: #34866b;
+
   background: #edf8f4;
 }
 
 
 .research-icon-purple {
   color: #7457b4;
+
   background: #f2effb;
 }
 
 
 body.dark .research-icon-blue {
   color: #9bb4f6;
+
   background: #1d2946;
 }
 
 
 body.dark .research-icon-red {
   color: #efa4ac;
+
   background: #392229;
 }
 
 
 body.dark .research-icon-green {
   color: #80d4b4;
+
   background: #173128;
 }
 
 
 body.dark .research-icon-purple {
   color: #c0aaed;
+
   background: #292239;
 }
 
@@ -1161,12 +1165,12 @@ body.dark .research-icon-purple {
 ===================================================== */
 
 .experience-section + .experience-section {
-  margin-top: 52px;
+  margin-top: 46px;
 }
 
 
 .experience-section-heading {
-  margin-bottom: 22px;
+  margin-bottom: 20px;
 
   display: flex;
   align-items: center;
@@ -1273,7 +1277,7 @@ body.dark .purple-heading {
 .timeline-entry {
   position: relative;
 
-  margin-bottom: 16px;
+  margin-bottom: 14px;
 }
 
 
@@ -1286,7 +1290,7 @@ body.dark .purple-heading {
   position: absolute;
 
   left: -35px;
-  top: 29px;
+  top: 27px;
 
   width: 16px;
   height: 16px;
@@ -1327,7 +1331,7 @@ body.dark .purple-heading {
 ===================================================== */
 
 .experience-card {
-  padding: 22px 23px;
+  padding: 20px 22px;
 
   background: var(--surface);
 
@@ -1395,13 +1399,13 @@ body.dark .purple-heading {
 .experience-description {
   max-width: 790px;
 
-  margin: 16px 0 0;
+  margin: 13px 0 0;
 
   color: var(--muted);
 
   font-size: 13.5px;
 
-  line-height: 1.72;
+  line-height: 1.7;
 }
 
 
@@ -1416,7 +1420,7 @@ body.dark .purple-heading {
 
   gap: 7px;
 
-  margin-top: 13px;
+  margin-top: 11px;
 }
 
 
@@ -1468,7 +1472,7 @@ body.dark .teaching-tags span {
 .service-card {
   position: relative;
 
-  padding: 23px;
+  padding: 21px;
 
   background: var(--surface);
 
@@ -1494,7 +1498,7 @@ body.dark .teaching-tags span {
   width: 44px;
   height: 44px;
 
-  margin-bottom: 15px;
+  margin-bottom: 14px;
 
   display: flex;
   align-items: center;
@@ -1508,36 +1512,42 @@ body.dark .teaching-tags span {
 
 .service-blue {
   color: #4269be;
+
   background: #edf3ff;
 }
 
 
 .service-purple {
   color: #7657b4;
+
   background: #f2effb;
 }
 
 
 .service-green {
   color: #328568;
+
   background: #edf8f3;
 }
 
 
 body.dark .service-blue {
   color: #9cb6f9;
+
   background: #1d2946;
 }
 
 
 body.dark .service-purple {
   color: #bea8eb;
+
   background: #292239;
 }
 
 
 body.dark .service-green {
   color: #84d4b5;
+
   background: #173128;
 }
 
@@ -1558,7 +1568,7 @@ body.dark .service-green {
 
 
 .service-card h4 {
-  margin: 2px 0 9px;
+  margin: 2px 0 8px;
 
   color: var(--text);
 
@@ -1568,7 +1578,7 @@ body.dark .service-green {
 
 
 .service-organisation {
-  margin: 0 0 10px;
+  margin: 0 0 8px;
 
   color: var(--accent) !important;
 
@@ -1585,7 +1595,7 @@ body.dark .service-green {
 
   font-size: 13px;
 
-  line-height: 1.7;
+  line-height: 1.65;
 }
 
 
@@ -1678,8 +1688,6 @@ body.dark .service-green {
   line-height: 1.78;
 }
 
-
-/* CLICKABLE EMAIL + LINKEDIN */
 
 .contact-inline-link {
   color: var(--text);
